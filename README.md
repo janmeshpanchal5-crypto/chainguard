@@ -4,7 +4,7 @@
 > disruptions, finding purchase orders that will miss their delivery promise, evaluating backup suppliers and freight
 > modes against cost/SLA/budget constraints, and **proposing reroutes that only execute after a human approves them.**
 
-**Live demo:** `<your-vercel-url>` · **Demo video:** `<your-drive-link>`
+**Live demo:** [https://chainguard-inky.vercel.app](https://chainguard-inky.vercel.app) · **Demo video:** `<your-drive-link>`
 
 ---
 

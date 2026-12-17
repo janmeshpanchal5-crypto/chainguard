@@ -119,9 +119,6 @@ export async function POST(req: Request) {
           temperature: 0.2,
           maxRetries: 2,
           abortSignal: req.signal,
-          providerOptions: {
-            google: { thinkingConfig: { thinkingBudget: 0 } },
-          },
           telemetry: { functionId: "chainguard-agent" },
           onStepEnd: (step) => {
             stepCount += 1;

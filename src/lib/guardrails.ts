@@ -91,9 +91,6 @@ export async function classifyInput(input: string, abortSignal?: AbortSignal): P
       maxRetries: 1,
       abortSignal,
       timeout: 8000,
-      providerOptions: {
-        google: { thinkingConfig: { thinkingBudget: 0 } },
-      },
       telemetry: { functionId: "chainguard-input-guard" },
     });
     const verdict = guardVerdictSchema.parse(output);
